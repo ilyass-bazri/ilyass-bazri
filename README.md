@@ -23,8 +23,7 @@ API Express + Prisma + PostgreSQL (18 modèles, 74 routes), application mobile E
 Projet académique (ISMAGI), réalisé seul. Application web qui suit les durées de conservation des préparations en cuisine : date limite calculée par le serveur, contrôle du matin, étiquette imprimable, statistiques de gaspillage et export CSV.
 API REST sécurisée (Sanctum, rôles gérant / employé), 31 tests PHPUnit + 5 tests Vitest.
 
-<!-- Après le 12 déc. (dépôt public) : mettre le titre en lien vers https://github.com/ilyass-bazri/pedagogical-search-analytics -->
-### 📊 Analyse des recherches pédagogiques — Hadoop + MongoDB + Flask
+### 📊 [Analyse des recherches pédagogiques](https://github.com/ilyass-bazri/pedagogical-search-analytics) — Hadoop + MongoDB + Flask
 Projet académique Big Data (ISMAGI), réalisé seul. Repère les thèmes difficiles à trouver sur une plateforme pédagogique : job Hadoop Streaming (Python) sur HDFS, stockage MongoDB indexé, tableau de bord Flask + Chart.js. Données fictives générées.
 
 ## Contact
