@@ -12,6 +12,13 @@
 
 ## Projets mis en avant
 
+### ☕ [Architecture microservices – cabinet médical](https://github.com/ilyass-bazri/microservices-cabinet-medical) — Spring Boot
+Projet académique (ISMAGI). 5 services Spring Boot (patients, rendez-vous, Config Server, Eureka, API Gateway), OpenFeign + circuit breaker Resilience4j, validation et erreurs centralisées, 20 tests, Docker Compose.
+
+### ⚽ [YouScout](https://github.com/ilyass-bazri/youscout) — Node.js + React Native + React
+Projet de fin d'année (ISMAGI), réalisé seul. Plateforme de découverte de talents footballistiques : fil vidéo (3 fils, cache Redis), notation 1 à 5 étoiles par compétence, messagerie temps réel (Socket.io), panneau d'administration.
+API Express + Prisma + PostgreSQL (18 modèles, 74 routes), application mobile Expo, admin React.
+
 ### 🥗 [FreshTrack](https://github.com/ilyass-bazri/freshtrack) — Laravel 12 + React 19
 Projet académique (ISMAGI), réalisé seul. Application web qui suit les durées de conservation des préparations en cuisine : date limite calculée par le serveur, contrôle du matin, étiquette imprimable, statistiques de gaspillage et export CSV.
 API REST sécurisée (Sanctum, rôles gérant / employé), 31 tests PHPUnit + 5 tests Vitest.
@@ -19,9 +26,6 @@ API REST sécurisée (Sanctum, rôles gérant / employé), 31 tests PHPUnit + 5 
 <!-- Après le 12 déc. (dépôt public) : mettre le titre en lien vers https://github.com/ilyass-bazri/pedagogical-search-analytics -->
 ### 📊 Analyse des recherches pédagogiques — Hadoop + MongoDB + Flask
 Projet académique Big Data (ISMAGI), réalisé seul. Repère les thèmes difficiles à trouver sur une plateforme pédagogique : job Hadoop Streaming (Python) sur HDFS, stockage MongoDB indexé, tableau de bord Flask + Chart.js. Données fictives générées.
-
-### Aussi
-- **Architecture microservices – cabinet médical** (projet académique) : 5 services Spring Boot, Eureka, Config Server, API Gateway, OpenFeign + Resilience4j, 20 tests, Docker Compose. *(dépôt à venir)*
 
 ## Contact
 - 📧 bazriilyass717@gmail.com
